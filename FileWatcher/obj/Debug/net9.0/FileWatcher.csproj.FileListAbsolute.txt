@@ -1,0 +1,14 @@
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/bin/Debug/net9.0/FileWatcher
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/bin/Debug/net9.0/FileWatcher.deps.json
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/bin/Debug/net9.0/FileWatcher.runtimeconfig.json
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/bin/Debug/net9.0/FileWatcher.dll
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/bin/Debug/net9.0/FileWatcher.pdb
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/obj/Debug/net9.0/FileWatcher.GeneratedMSBuildEditorConfig.editorconfig
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/obj/Debug/net9.0/FileWatcher.AssemblyInfoInputs.cache
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/obj/Debug/net9.0/FileWatcher.AssemblyInfo.cs
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/obj/Debug/net9.0/FileWatcher.csproj.CoreCompileInputs.cache
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/obj/Debug/net9.0/FileWatcher.dll
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/obj/Debug/net9.0/refint/FileWatcher.dll
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/obj/Debug/net9.0/FileWatcher.pdb
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/obj/Debug/net9.0/FileWatcher.genruntimeconfig.cache
+/home/frvgv/Documentos/Coding/CodeCrafters/FileWatcher/FileWatcher/obj/Debug/net9.0/ref/FileWatcher.dll
